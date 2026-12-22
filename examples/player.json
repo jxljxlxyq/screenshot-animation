@@ -1,0 +1,591 @@
+{
+  "source": "player.png",
+  "duration": 6,
+  "fps": 30,
+  "size": [
+    540,
+    720
+  ],
+  "hero": "star",
+  "matte": "#121722",
+  "layers": [
+    {
+      "id": "line",
+      "box": [
+        60,
+        974,
+        780,
+        39
+      ],
+      "mask": "key"
+    },
+    {
+      "id": "play",
+      "box": [
+        385,
+        1037,
+        131,
+        131
+      ],
+      "mask": "key"
+    },
+    {
+      "id": "disc",
+      "box": [
+        209,
+        208,
+        483,
+        483
+      ],
+      "mask": "ellipse",
+      "fill": "#2c3153",
+      "track": [
+        {
+          "t": 2.3
+        },
+        {
+          "t": 4.7,
+          "angle": -360,
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "box": [
+        765,
+        854,
+        70,
+        70
+      ],
+      "mask": "key",
+      "trail": true,
+      "shadow": 6,
+      "track": [
+        {
+          "t": 0.16
+        },
+        {
+          "t": 0.36,
+          "scale": 0.77,
+          "angle": 19,
+          "to": [
+            802,
+            907
+          ]
+        },
+        {
+          "t": 0.93,
+          "scale": 1.15,
+          "angle": -360,
+          "to": [
+            385,
+            950
+          ],
+          "arc": 108,
+          "ease": "linear"
+        },
+        {
+          "t": 1,
+          "scale": 1.12,
+          "angle": -360,
+          "to": [
+            385,
+            966
+          ]
+        },
+        {
+          "t": 1.53,
+          "scale": 1.14,
+          "angle": 0,
+          "to": [
+            450,
+            1011
+          ],
+          "arc": 98,
+          "ease": "linear"
+        },
+        {
+          "t": 1.6,
+          "scale": 1.13,
+          "to": [
+            450,
+            1045
+          ]
+        },
+        {
+          "t": 2.3,
+          "to": [
+            450,
+            608
+          ],
+          "scale": 1.45,
+          "via": [
+            293,
+            691
+          ],
+          "angle": -360,
+          "ease": "linear"
+        },
+        {
+          "t": 2.5,
+          "to": [
+            529.0,
+            586.83
+          ],
+          "via": [
+            492.34,
+            608.0
+          ],
+          "angle": -390,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 2.7,
+          "to": [
+            586.83,
+            529.0
+          ],
+          "via": [
+            565.66,
+            565.66
+          ],
+          "angle": -420,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 2.9,
+          "to": [
+            608.0,
+            450.0
+          ],
+          "via": [
+            608.0,
+            492.34
+          ],
+          "angle": -450,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 3.1,
+          "to": [
+            586.83,
+            371.0
+          ],
+          "via": [
+            608.0,
+            407.66
+          ],
+          "angle": -480,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 3.3,
+          "to": [
+            529.0,
+            313.17
+          ],
+          "via": [
+            565.66,
+            334.34
+          ],
+          "angle": -510,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 3.5,
+          "to": [
+            450.0,
+            292.0
+          ],
+          "via": [
+            492.34,
+            292.0
+          ],
+          "angle": -540,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 3.7,
+          "to": [
+            371.0,
+            313.17
+          ],
+          "via": [
+            407.66,
+            292.0
+          ],
+          "angle": -570,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 3.9,
+          "to": [
+            313.17,
+            371.0
+          ],
+          "via": [
+            334.34,
+            334.34
+          ],
+          "angle": -600,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 4.1,
+          "to": [
+            292.0,
+            450.0
+          ],
+          "via": [
+            292.0,
+            407.66
+          ],
+          "angle": -630,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 4.3,
+          "to": [
+            313.17,
+            529.0
+          ],
+          "via": [
+            292.0,
+            492.34
+          ],
+          "angle": -660,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 4.5,
+          "to": [
+            371.0,
+            586.83
+          ],
+          "via": [
+            334.34,
+            565.66
+          ],
+          "angle": -690,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 4.7,
+          "to": [
+            450.0,
+            608.0
+          ],
+          "via": [
+            407.66,
+            608.0
+          ],
+          "angle": -720,
+          "scale": 1.45,
+          "ease": "linear"
+        },
+        {
+          "t": 5.4,
+          "to": "home",
+          "angle": -360,
+          "via": [
+            800,
+            609
+          ],
+          "ease": "linear"
+        },
+        {
+          "t": 5.48,
+          "to": [
+            800,
+            902
+          ],
+          "scale": 0.88,
+          "angle": -352
+        },
+        {
+          "t": 5.73,
+          "angle": -360
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "t": 0.36,
+      "id": "star",
+      "sound": "zip",
+      "hz": 400,
+      "gain": 0.42,
+      "squash": -0.21,
+      "sweep": -0.8
+    },
+    {
+      "t": 0.93,
+      "id": "star",
+      "sound": "spring",
+      "hz": 523,
+      "gain": 0.65,
+      "squash": 0.37,
+      "target": "line",
+      "react": "press",
+      "power": 0.94,
+      "burst": "#ffb270",
+      "radius": 62,
+      "at": [
+        385,
+        976
+      ]
+    },
+    {
+      "t": 1.53,
+      "id": "star",
+      "sound": "thud",
+      "hz": 140,
+      "gain": 0.73,
+      "squash": 0.44,
+      "target": "play",
+      "react": "press",
+      "power": 1.05,
+      "shake": 0.35
+    },
+    {
+      "t": 1.53,
+      "id": "star",
+      "sound": "tap",
+      "hz": 392,
+      "gain": 0.47,
+      "squash": 0
+    },
+    {
+      "t": 1.63,
+      "id": "star",
+      "sound": "air",
+      "hz": 380,
+      "gain": 0.8,
+      "squash": 0,
+      "length": 0.6
+    },
+    {
+      "t": 2.3,
+      "id": "star",
+      "sound": "bell",
+      "hz": 262,
+      "gain": 0.61,
+      "squash": 0.23,
+      "length": 0.8,
+      "burst": "#ffd891",
+      "radius": 105
+    },
+    {
+      "t": 2.3,
+      "id": "star",
+      "sound": "thud",
+      "hz": 200,
+      "gain": 0.37,
+      "squash": 0
+    },
+    {
+      "t": 2.6,
+      "id": "star",
+      "sound": "bell",
+      "hz": 330,
+      "gain": 0.44,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 2.9,
+      "id": "star",
+      "sound": "bell",
+      "hz": 392,
+      "gain": 0.61,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 2.9,
+      "id": "star",
+      "sound": "thud",
+      "hz": 200,
+      "gain": 0.37,
+      "squash": 0
+    },
+    {
+      "t": 3.2,
+      "id": "star",
+      "sound": "bell",
+      "hz": 494,
+      "gain": 0.44,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 3.5,
+      "id": "star",
+      "sound": "bell",
+      "hz": 523,
+      "gain": 0.61,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 3.5,
+      "id": "star",
+      "sound": "thud",
+      "hz": 200,
+      "gain": 0.37,
+      "squash": 0
+    },
+    {
+      "t": 3.8,
+      "id": "star",
+      "sound": "bell",
+      "hz": 659,
+      "gain": 0.44,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 4.1,
+      "id": "star",
+      "sound": "bell",
+      "hz": 784,
+      "gain": 0.61,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 4.1,
+      "id": "star",
+      "sound": "thud",
+      "hz": 200,
+      "gain": 0.37,
+      "squash": 0
+    },
+    {
+      "t": 4.4,
+      "id": "star",
+      "sound": "bell",
+      "hz": 988,
+      "gain": 0.44,
+      "squash": 0,
+      "length": 0.8
+    },
+    {
+      "t": 4.7,
+      "id": "star",
+      "sound": "bell",
+      "hz": 1047,
+      "gain": 0.61,
+      "squash": 0.23,
+      "length": 0.8,
+      "burst": "#ffd891",
+      "radius": 105
+    },
+    {
+      "t": 4.7,
+      "id": "star",
+      "sound": "thud",
+      "hz": 200,
+      "gain": 0.37,
+      "squash": 0
+    },
+    {
+      "t": 4.72,
+      "id": "star",
+      "sound": "air",
+      "hz": 330,
+      "gain": 0.56,
+      "squash": 0,
+      "sweep": 0.85,
+      "length": 0.58
+    },
+    {
+      "t": 5.4,
+      "id": "star",
+      "sound": "bell",
+      "hz": 784,
+      "gain": 0.6,
+      "squash": 0,
+      "length": 0.46,
+      "burst": "#FFD8A3",
+      "radius": 73
+    },
+    {
+      "t": 5.4,
+      "id": "star",
+      "sound": "pop",
+      "hz": 391,
+      "gain": 0.4,
+      "squash": 0
+    }
+  ],
+  "camera": [
+    [
+      0.13,
+      450,
+      600,
+      1
+    ],
+    [
+      0.8,
+      454,
+      853,
+      1.1
+    ],
+    [
+      1.53,
+      432,
+      912,
+      1.16
+    ],
+    [
+      2.43,
+      430,
+      490,
+      1.14
+    ],
+    [
+      3.5,
+      411,
+      459,
+      1.21
+    ],
+    [
+      4.7,
+      422,
+      500,
+      1.15
+    ],
+    [
+      5.41,
+      476,
+      671,
+      1.05
+    ],
+    [
+      5.86,
+      450,
+      600,
+      1
+    ]
+  ],
+  "review": [
+    0.63,
+    1.2,
+    1.95,
+    5.08
+  ]
+}
