@@ -1,0 +1,4 @@
+interface:
+  display_name: "截图互动动画"
+  short_description: "从聊天、社交或其他界面截图中选择主角，编排互动并生成带音效的循环短片"
+  default_prompt: "用 $screenshot-animation 让这张截图动起来，按画面内容设计互动，直接交付带音效的 MP4。"
